@@ -1,5 +1,5 @@
 # 정보처리기사 정리 
-<!--
+
 <details>
 <summary>📝 소프트웨어설계</summary>
 <div markdown="1">
